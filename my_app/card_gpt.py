@@ -20,7 +20,7 @@ if "pre_memory" not in st.session_state:
     )
 
 # 화면에 출력할 대화 기록 저장: ChatGPT 서비스와 유사하게 웹 상에서 우리의 질의 응답 내역이 계속 보여져야 하기 때문에 세션으로 관리가 필요 
-if "messages" not in st.sessoin_state:
+if "messages" not in st.session_state:
     st.session_state["messages"] = [
         {"role": "assistant", "content": "안녕하세요, 저는 카드 추천 AI assistant입니다."}
     ]
